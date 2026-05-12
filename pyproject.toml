@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "instagram-video-gen"
+version = "0.1.0"
+description = "Instagram video generation pipeline using LLM scripts, TTS, Whisper, and OpenCV rendering"
+requires-python = ">=3.10"
+
+
+dependencies = [
+    # Core Pipeline
+    "requests>=2.32.0",
+    "beautifulsoup4>=4.14.0",
+    "opencv-python>=4.13.0",
+    "numpy>=2.3.0",
+    "soundfile>=0.13.0",
+    "tqdm>=4.67.0",
+    
+    # Machine Learning & AI
+    "torch>=2.5.1",
+    "openai-whisper>=20250625",
+    "transformers>=4.57.0",
+    "accelerate>=1.12.0",
+    "qwen-tts==0.0.5"
+]
+
+[project.optional-dependencies]
+# GPU acceleration for alpha blending (optional, requires CUDA 12.x)
+gpu = ["cupy-cuda12x>=13.6.0"]
+
+# Dev environment dependencies
+dev = [
+    "ipykernel>=7.1.0",
+    "jupyter-client>=8.8.0"
+]
+
+[tool.setuptools]
+packages = ["pipeline"]

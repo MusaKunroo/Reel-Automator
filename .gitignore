@@ -1,0 +1,38 @@
+# Python environments and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Generated Outputs
+audios/output/
+images/downloaded/
+scripts/
+subtitles.ass
+api_key.txt
+videos/*.mp4
+videos/output/
+videos/backgrounds/
+
+# Archives and compressed files
+*.rar
+*.zip
+*.tar.gz
+
+# IDE / OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
